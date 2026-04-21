@@ -1,0 +1,114 @@
+{
+  "rows": [
+    {
+      "hypothesis_id": "H0",
+      "hypothesis_title": "Контрольный запуск resnet18",
+      "experiment_id": "exp01_resnet18_control",
+      "model": "resnet18",
+      "family": "cnn",
+      "baseline_model": "resnet18",
+      "delta_test_f1": 0.0,
+      "delta_result_f1": 0.0,
+      "status": "not_confirmed"
+    },
+    {
+      "hypothesis_id": "H1",
+      "hypothesis_title": "Сильные аугментации улучшают обобщение",
+      "experiment_id": "exp02_resnet18_aug_strong",
+      "model": "resnet18",
+      "family": "cnn",
+      "baseline_model": "resnet18",
+      "delta_test_f1": 0.008666246495828478,
+      "delta_result_f1": 0.01154678371611384,
+      "status": "confirmed"
+    },
+    {
+      "hypothesis_id": "H2",
+      "hypothesis_title": "Тюнинг LR/WD + scheduler улучшает качество",
+      "experiment_id": "exp03_resnet18_lr_scheduler",
+      "model": "resnet18",
+      "family": "cnn",
+      "baseline_model": "resnet18",
+      "delta_test_f1": -0.005780395105041247,
+      "delta_result_f1": -0.017343551305406657,
+      "status": "not_confirmed"
+    },
+    {
+      "hypothesis_id": "H3",
+      "hypothesis_title": "Балансировка классов улучшает macro-метрики",
+      "experiment_id": "exp04_resnet18_weighted",
+      "model": "resnet18",
+      "family": "cnn",
+      "baseline_model": "resnet18",
+      "delta_test_f1": -0.008677111900161516,
+      "delta_result_f1": -0.011709339426262066,
+      "status": "not_confirmed"
+    },
+    {
+      "hypothesis_id": "H4",
+      "hypothesis_title": "Более сильная CNN-архитектура улучшает baseline",
+      "experiment_id": "exp05_efficientnet_b0",
+      "model": "efficientnet_b0",
+      "family": "cnn",
+      "baseline_model": "resnet18",
+      "delta_test_f1": -0.01734118531512352,
+      "delta_result_f1": -0.023124091267983427,
+      "status": "not_confirmed"
+    },
+    {
+      "hypothesis_id": "H0",
+      "hypothesis_title": "Контрольный запуск vit_b_16",
+      "experiment_id": "exp06_vit_b16_control",
+      "model": "vit_b_16",
+      "family": "transformer",
+      "baseline_model": "vit_b_16",
+      "delta_test_f1": 0.008693161273395145,
+      "delta_result_f1": 0.03797378760940462,
+      "status": "confirmed"
+    },
+    {
+      "hypothesis_id": "H5",
+      "hypothesis_title": "Scheduler и мягкие аугментации помогают ViT",
+      "experiment_id": "exp07_vit_b16_scheduler",
+      "model": "vit_b_16",
+      "family": "transformer",
+      "baseline_model": "vit_b_16",
+      "delta_test_f1": -0.005774735631136618,
+      "delta_result_f1": 0.003084913143310164,
+      "status": "not_confirmed"
+    },
+    {
+      "hypothesis_id": "H6",
+      "hypothesis_title": "Swin как более сильный Transformer-бейзлайн",
+      "experiment_id": "exp08_swin_t",
+      "model": "swin_t",
+      "family": "transformer",
+      "baseline_model": "vit_b_16",
+      "delta_test_f1": 0.008690456610898845,
+      "delta_result_f1": 0.006191765021135831,
+      "status": "confirmed"
+    },
+    {
+      "hypothesis_id": "H7",
+      "hypothesis_title": "TTA улучшает итоговые метрики без переобучения",
+      "experiment_id": "exp09_resnet18_tta",
+      "model": "resnet18",
+      "family": "cnn",
+      "baseline_model": "resnet18",
+      "delta_test_f1": 0.005727594186116347,
+      "delta_result_f1": -0.017646075538552797,
+      "status": "not_confirmed"
+    },
+    {
+      "hypothesis_id": "H7",
+      "hypothesis_title": "TTA улучшает итоговые метрики без переобучения",
+      "experiment_id": "exp10_swin_t_tta",
+      "model": "swin_t",
+      "family": "transformer",
+      "baseline_model": "vit_b_16",
+      "delta_test_f1": -0.0028662768765490565,
+      "delta_result_f1": 0.011972884486465829,
+      "status": "not_confirmed"
+    }
+  ]
+}

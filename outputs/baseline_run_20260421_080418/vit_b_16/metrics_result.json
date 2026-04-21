@@ -1,0 +1,36 @@
+{
+  "dataset": "result",
+  "model": "vit_b_16",
+  "class_names": [
+    "man",
+    "woman"
+  ],
+  "loss": 0.18786526459936764,
+  "accuracy": 0.9364161849710982,
+  "precision_macro": 0.9444444444444444,
+  "recall_macro": 0.9352941176470588,
+  "f1_macro": 0.9359970403255642,
+  "precision_per_class": {
+    "man": 0.8888888888888888,
+    "woman": 1.0
+  },
+  "recall_per_class": {
+    "man": 1.0,
+    "woman": 0.8705882352941177
+  },
+  "f1_per_class": {
+    "man": 0.9411764705882353,
+    "woman": 0.9308176100628931
+  },
+  "roc_auc_binary": 0.9970588235294118,
+  "confusion_matrix": [
+    [
+      176,
+      0
+    ],
+    [
+      22,
+      148
+    ]
+  ]
+}

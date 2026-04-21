@@ -1,0 +1,17 @@
+{
+  "experiment_id": "exp02_resnet18_aug_strong",
+  "hypothesis_id": "H1",
+  "hypothesis_title": "Сильные аугментации улучшают обобщение",
+  "model_name": "resnet18",
+  "augmentation": "strong",
+  "use_scheduler": false,
+  "use_weighted_loss": false,
+  "use_weighted_sampler": false,
+  "use_tta": false,
+  "lr_head": 0.001,
+  "lr_finetune": 0.0001,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "head_epochs": 2,
+  "finetune_epochs": 6
+}

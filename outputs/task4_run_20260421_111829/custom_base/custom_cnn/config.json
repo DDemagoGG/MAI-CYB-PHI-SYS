@@ -1,0 +1,15 @@
+{
+  "run_stage": "custom_base",
+  "model_name": "custom_cnn",
+  "family": "cnn",
+  "augmentation": "none",
+  "use_scheduler": false,
+  "use_weighted_loss": false,
+  "use_weighted_sampler": false,
+  "use_tta": false,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "epochs": 12,
+  "dropout": 0.2
+}

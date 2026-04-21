@@ -1,0 +1,17 @@
+{
+  "experiment_id": "exp08_swin_t",
+  "hypothesis_id": "H6",
+  "hypothesis_title": "Swin как более сильный Transformer-бейзлайн",
+  "model_name": "swin_t",
+  "augmentation": "light",
+  "use_scheduler": true,
+  "use_weighted_loss": false,
+  "use_weighted_sampler": false,
+  "use_tta": false,
+  "lr_head": 0.001,
+  "lr_finetune": 0.0002,
+  "weight_decay": 0.0001,
+  "batch_size": 16,
+  "head_epochs": 2,
+  "finetune_epochs": 6
+}

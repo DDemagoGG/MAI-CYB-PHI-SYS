@@ -1,0 +1,17 @@
+{
+  "experiment_id": "exp07_vit_b16_scheduler",
+  "hypothesis_id": "H5",
+  "hypothesis_title": "Scheduler и мягкие аугментации помогают ViT",
+  "model_name": "vit_b_16",
+  "augmentation": "light",
+  "use_scheduler": true,
+  "use_weighted_loss": false,
+  "use_weighted_sampler": false,
+  "use_tta": false,
+  "lr_head": 0.0008,
+  "lr_finetune": 0.00015,
+  "weight_decay": 5e-05,
+  "batch_size": 16,
+  "head_epochs": 2,
+  "finetune_epochs": 6
+}

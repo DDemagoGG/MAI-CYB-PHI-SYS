@@ -1,0 +1,17 @@
+{
+  "experiment_id": "exp03_resnet18_lr_scheduler",
+  "hypothesis_id": "H2",
+  "hypothesis_title": "Тюнинг LR/WD + scheduler улучшает качество",
+  "model_name": "resnet18",
+  "augmentation": "light",
+  "use_scheduler": true,
+  "use_weighted_loss": false,
+  "use_weighted_sampler": false,
+  "use_tta": false,
+  "lr_head": 0.0008,
+  "lr_finetune": 0.0002,
+  "weight_decay": 5e-05,
+  "batch_size": 32,
+  "head_epochs": 2,
+  "finetune_epochs": 6
+}

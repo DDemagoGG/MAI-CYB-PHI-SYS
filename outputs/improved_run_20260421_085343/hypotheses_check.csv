@@ -1,0 +1,11 @@
+hypothesis_id,hypothesis_title,experiment_id,model,family,baseline_model,delta_test_f1,delta_result_f1,status
+H0,Контрольный запуск resnet18,exp01_resnet18_control,resnet18,cnn,resnet18,0.0,0.0,not_confirmed
+H1,Сильные аугментации улучшают обобщение,exp02_resnet18_aug_strong,resnet18,cnn,resnet18,0.008666246495828478,0.01154678371611384,confirmed
+H2,Тюнинг LR/WD + scheduler улучшает качество,exp03_resnet18_lr_scheduler,resnet18,cnn,resnet18,-0.005780395105041247,-0.017343551305406657,not_confirmed
+H3,Балансировка классов улучшает macro-метрики,exp04_resnet18_weighted,resnet18,cnn,resnet18,-0.008677111900161516,-0.011709339426262066,not_confirmed
+H4,Более сильная CNN-архитектура улучшает baseline,exp05_efficientnet_b0,efficientnet_b0,cnn,resnet18,-0.01734118531512352,-0.023124091267983427,not_confirmed
+H0,Контрольный запуск vit_b_16,exp06_vit_b16_control,vit_b_16,transformer,vit_b_16,0.008693161273395145,0.03797378760940462,confirmed
+H5,Scheduler и мягкие аугментации помогают ViT,exp07_vit_b16_scheduler,vit_b_16,transformer,vit_b_16,-0.005774735631136618,0.003084913143310164,not_confirmed
+H6,Swin как более сильный Transformer-бейзлайн,exp08_swin_t,swin_t,transformer,vit_b_16,0.008690456610898845,0.006191765021135831,confirmed
+H7,TTA улучшает итоговые метрики без переобучения,exp09_resnet18_tta,resnet18,cnn,resnet18,0.005727594186116347,-0.017646075538552797,not_confirmed
+H7,TTA улучшает итоговые метрики без переобучения,exp10_swin_t_tta,swin_t,transformer,vit_b_16,-0.0028662768765490565,0.011972884486465829,not_confirmed

@@ -1,0 +1,17 @@
+{
+  "experiment_id": "exp05_efficientnet_b0",
+  "hypothesis_id": "H4",
+  "hypothesis_title": "Более сильная CNN-архитектура улучшает baseline",
+  "model_name": "efficientnet_b0",
+  "augmentation": "light",
+  "use_scheduler": true,
+  "use_weighted_loss": false,
+  "use_weighted_sampler": false,
+  "use_tta": false,
+  "lr_head": 0.001,
+  "lr_finetune": 0.0002,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "head_epochs": 2,
+  "finetune_epochs": 6
+}

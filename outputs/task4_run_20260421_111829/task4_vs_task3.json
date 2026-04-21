@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "custom_model": "custom_cnn",
+      "family": "cnn",
+      "task3_improved_model": "resnet18",
+      "task3_improved_experiment_id": "exp02_resnet18_aug_strong",
+      "task3_test_f1_macro": 0.96531328320802,
+      "custom_test_f1_macro": 0.6906545209176788,
+      "delta_test_f1_macro": -0.27465876229034125,
+      "task3_result_f1_macro": 0.9537433155080214,
+      "custom_result_f1_macro": 0.6057928450262045,
+      "delta_result_f1_macro": -0.34795047048181693,
+      "task3_test_accuracy": 0.9653179190751445,
+      "custom_test_accuracy": 0.6936416184971098,
+      "delta_test_accuracy": -0.2716763005780347,
+      "task3_result_accuracy": 0.953757225433526,
+      "custom_result_accuracy": 0.6098265895953757,
+      "delta_result_accuracy": -0.3439306358381503
+    },
+    {
+      "custom_model": "custom_transformer",
+      "family": "transformer",
+      "task3_improved_model": "vit_b_16",
+      "task3_improved_experiment_id": "exp06_vit_b16_control",
+      "task3_test_f1_macro": 0.979767265072218,
+      "custom_test_f1_macro": 0.5766200677193335,
+      "delta_test_f1_macro": -0.4031471973528845,
+      "task3_result_f1_macro": 0.9739708279349688,
+      "custom_result_f1_macro": 0.5937818683531719,
+      "delta_result_f1_macro": -0.3801889595817969,
+      "task3_test_accuracy": 0.9797687861271677,
+      "custom_test_accuracy": 0.5780346820809249,
+      "delta_test_accuracy": -0.40173410404624277,
+      "task3_result_accuracy": 0.9739884393063584,
+      "custom_result_accuracy": 0.6040462427745664,
+      "delta_result_accuracy": -0.36994219653179194
+    }
+  ]
+}
