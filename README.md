@@ -11,13 +11,14 @@ curl -L -o ./dataset.zip https://www.kaggle.com/api/v1/datasets/download/gmlmrin
 Установка зависимостей:
 
 ```bash
-python3 -m pip install -r requirements.txt
+python3 -m venv .venv
+./venv/bin/python -m pip install -r requirements.txt
 ```
 
 Скрипт обучения и оценки:
 
 ```bash
-python3 scripts/train_torchvision_baselines.py \
+./venv/bin/python scripts/train_torchvision_baselines.py \
   --data-dir dataset \
   --output-dir outputs
 ```
